@@ -1,0 +1,68 @@
+/* Style Umum */
+body {
+    font-family: "Times New Roman", serif;
+    background: linear-gradient(to right, #ffb6f9, #d8b0ff);
+    margin: 0;
+    padding: 0;
+}
+
+/* Judul */
+#judul-profil {
+    color: #6a0dad;
+    margin: 30px auto;
+    text-align: center;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 5px #ffb6f9;
+}
+
+/* Foto Profil */
+.foto-profil {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.foto-profil img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #6a0dad;
+}
+
+/* Card Style */
+.card {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 500px;
+    border-radius: 12px;
+    border: 2px solid #6a0dad;  /* kotaknya ada garis */
+    text-align: left;            /* teks rata kiri */
+}
+
+/* Judul bagian */
+.card h2 {
+    color: #ff1493;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ff1493;
+    padding-bottom: 5px;
+}
+
+/* Teks Biodata & Kontak */
+.card p {
+    color: #333;
+    font-size: 1.1em;
+    margin: 8px 0;
+}
+
+/* Link */
+a {
+    color: #6a0dad;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff1493;
+    text-decoration: underline;
+}
